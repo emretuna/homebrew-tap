@@ -33,6 +33,6 @@ class Tuiomp < Formula
   caveats <<~EOS
     The tuiomp binary is not signed. If macOS blocks it on first run,
     remove the quarantine attribute:
-      xattr -dr com.apple.quarantine #{bin}/tuiomp
+      xattr -dr com.apple.quarantine $(brew --prefix)/bin/tuiomp
   EOS
 end
