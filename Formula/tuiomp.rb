@@ -30,9 +30,11 @@ class Tuiomp < Formula
     bin.install "tuiomp"
   end
 
-  caveats <<~EOS
-    The tuiomp binary is not signed. If macOS blocks it on first run,
-    remove the quarantine attribute:
-      xattr -dr com.apple.quarantine $(brew --prefix)/bin/tuiomp
-  EOS
+  def caveats
+    <<~EOS
+      The tuiomp binary is not signed. If macOS blocks it on first run,
+      remove the quarantine attribute:
+        xattr -dr com.apple.quarantine #{bin}/tuiomp
+    EOS
+  end
 end
