@@ -14,8 +14,6 @@ cask "tuiomp-ghostty" do
   desc "tuiomp built with the libghostty-vt terminal engine"
   homepage "https://github.com/emretuna/tuiomp"
 
-  conflicts_with formula: "tuiomp"
-
   binary "tuiomp"
 
   postflight do
