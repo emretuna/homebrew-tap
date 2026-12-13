@@ -1,13 +1,13 @@
 cask "tuiomp-ghostty" do
-  version "0.2.1"
+  version "0.2.3"
 
   on_arm do
-    sha256 "1db6fab44f780bc1fe7c28dc18c9bb414f1ba0552a385d12208313ab4eb75c03"
-    url "https://github.com/emretuna/tuiomp/releases/download/v0.2.1/tuiomp-ghostty_0.2.1_Darwin_arm64.tar.gz"
+    sha256 "34f68466634e1b8bfaa4a34fff54668e27d69b3bb4906483ddf619ca9f658093"
+    url "https://github.com/emretuna/tuiomp/releases/download/v0.2.3/tuiomp-ghostty_0.2.3_Darwin_arm64.tar.gz"
   end
   on_intel do
-    sha256 "a92007693b3a79d5694a648227478b4ea3f1903d333a41c56d2ff071f61196aa"
-    url "https://github.com/emretuna/tuiomp/releases/download/v0.2.1/tuiomp-ghostty_0.2.1_Darwin_x86_64.tar.gz"
+    sha256 "e9feaac4a1a818c6972ed4aeb32eb37e1cc3db0d54a45fe0b29ff05016c3a895"
+    url "https://github.com/emretuna/tuiomp/releases/download/v0.2.3/tuiomp-ghostty_0.2.3_Darwin_x86_64.tar.gz"
   end
 
   name "tuiomp-ghostty"
