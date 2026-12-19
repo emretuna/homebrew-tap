@@ -1,25 +1,25 @@
 class Termcmp < Formula
   desc "Terminal-native autocomplete engine using PTY proxying for macOS and Linux terminals"
   homepage "https://github.com/emretuna/termcmp"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emretuna/termcmp/releases/download/v0.3.0/termcmp-aarch64-apple-darwin.tar.xz"
-      sha256 "01572d1d1b74b26d0bf8674da6c6b9d87ce7d907a836453510b0dff1f0f1c16e"
+      url "https://github.com/emretuna/termcmp/releases/download/v0.3.1/termcmp-aarch64-apple-darwin.tar.xz"
+      sha256 "76ef933d63e59fe0897e9b1ad3eb38b637de950cc307b23996976d2cadb71632"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emretuna/termcmp/releases/download/v0.3.0/termcmp-x86_64-apple-darwin.tar.xz"
-      sha256 "f38da00d8a8c5d4bd9fff8b9988917c91cb11c2013f1da11fa4e0bd02b4d534d"
+      url "https://github.com/emretuna/termcmp/releases/download/v0.3.1/termcmp-x86_64-apple-darwin.tar.xz"
+      sha256 "cacc99c2d4211eb3168801d66ccfc743d87c0cd759a6378c635598bb9a2463ea"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emretuna/termcmp/releases/download/v0.3.0/termcmp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8bab477e5d9919b0d42c36b69b017ee928201ec530a92002ee513c7c3dfbd97a"
+      url "https://github.com/emretuna/termcmp/releases/download/v0.3.1/termcmp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "72a3613d8bc8c7dfbf55ddf6fd75bf10103939035866b1b54ea76796ca6d216e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emretuna/termcmp/releases/download/v0.3.0/termcmp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1755e0fbe9def40dcd0848914381bd40ce1807b33ad29e56a56c60f7fc5c9bcc"
+      url "https://github.com/emretuna/termcmp/releases/download/v0.3.1/termcmp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a7e1d5d7abfe93cef13b74c65e100f593e8e2001655c2052fcf362bad63a530d"
     end
   end
   license "MIT"
